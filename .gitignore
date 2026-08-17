@@ -1,36 +1,10 @@
-# Virtual environment
-.venv/
-venv/
-
-# Python
 __pycache__/
-*.pyc
-
-# Environment
-.env
-
-# IDE
-.vscode/
-.idea/
-
-# Testing
+*.py[cod]
 .pytest_cache/
 .coverage
-htmlcov/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Database
-*.db
-
-# Logs
+.venv/
+venv/
+.env
+.idea/
+.vscode/
 *.log
-
-# Build
-dist/
-build/
-
-# Alembic cache
-alembic/__pycache__/
